@@ -2,7 +2,7 @@
 
 - 🧠 I'm a full stack developer at KHON LABS (Includes WIT X, Tangkub and Zobyeteam) and Superfive studio developing websites, mobile apps and game scripts.
 - 🧑‍🎓 I'm currently studying at Kasetsart University
-- 🧑‍💻 I'm now the lead developer of [WIT X](https://witx.in.th), [KHON LABS](https://khonlabs.com), [Zobyeteam](https://zobyeteam.com) and [Superfive Studio](https://github.com/SuperfiveStudio)
+- 🧑‍💻 I'm now the lead developer of [WIT X](https://witx.in.th), [WITDEO](https://witdeo) and [KHON LABS](https://khonlabs.com)
 - 📺 Follow other works via YouTube [TAKZOBYE](https://youtube.com/@takzobye)
 - ✉️ Contact me at email thanathip@khonlabs.com
 
